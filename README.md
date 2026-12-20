@@ -1,4 +1,4 @@
-# CodeAlpha_NetworkSniffer
+# NetworkSniffer
 
 Basic network sniffer built in Python with Scapy for the CodeAlpha Cyber Security Internship (Task 1).
 
